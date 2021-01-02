@@ -8,4 +8,6 @@ En este repositorio hemos dejado los siguientes ficheros:
 
 1. El documento (en formato pdf) donde contestamos a todas las preguntas relacionadas con la Práctica 2
 2. Una carpeta con el codigo generado (que se corresponde con el apartado 7 del documento anterior)
-3. Dos ficheros CSV: uno con los datos descargados de kaggle.com 
+3. Dos ficheros CSV: 
+                    a) datos descargados desde kaggle.com 
+                    b) datos finales resultado de la realización de la práctica
